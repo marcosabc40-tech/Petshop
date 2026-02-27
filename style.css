@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.grade{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 5px;
+    margin-top: 20px;
+}
+.grade img{
+    width: 100%;
+    height: 100%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 5px;
+    padding: 10px;
+}
+/* 1. CONFIGURAÇÕES GERAIS */
+:root {
+    --cor-primaria: #2c3e50;    /* Azul escuro profissional */
+    --cor-secundaria: #3498db;  /* Azul brilhante para links/botões */
+    --cor-destaque: #f39c12;    /* Amarelo/Laranja para alertas e ícones */
+    --cor-fundo: #f9f7f2;       /* Bege muito claro (descansa a vista) */
+    --cor-texto: #444;
+    --branco: #ffffff;
+    --fonte-titulos: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif; /* Fonte com serifa é melhor para leitura de textos longos */
+    line-height: 1.8;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    padding: 20px;
+}
+
+/* 2. HEADER */
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: var(--cor-primaria);
+    color: var(--branco);
+    border-radius: 15px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    font-family: var(--fonte-titulos);
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+header p {
+    font-style: italic;
+    margin-top: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 3. CONTEÚDO PRINCIPAL (MAIN) */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--branco);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+h2, h3 {
+    font-family: var(--fonte-titulos);
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+    border-left: 5px solid var(--cor-secundaria);
+    padding-left: 15px;
+}
+
+/* 4. LISTAS E TEXTOS */
+ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+ul li {
+    margin-bottom: 15px;
+    padding: 15px;
+    background: #fdfdfd;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+ul li:hover {
+    transform: translateX(5px);
+    border-color: var(--cor-secundaria);
+}
+
+strong {
+    color: var(--cor-primaria);
+}
+
+/* 5. TABELA DE RAÇAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-family: var(--fonte-titulos);
+}
+
+table th {
+    background-color: var(--cor-secundaria);
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f9ff;
+}
+
+/* 6. GALERIA E BOTÕES */
+#galeria {
+    text-align: center;
+    background: #f0f4f8;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+#btn-galeria {
+    background-color: var(--cor-destaque);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#btn-galeria:hover {
+    background-color: #e67e22;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* 7. SINAIS DE EMERGÊNCIA (ALERTA) */
+section:last-of-type ul li {
+    border-left: 5px solid #e74c3c; /* Vermelho para emergência */
+}
+
+/* 8. FOOTER */
+footer {
+    margin-top: 60px;
+    padding: 40px;
+    background: #f1f1f1;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+footer h3 {
+    border: none;
+    padding: 0;
+    font-size: 1.2rem;
+}
+
+footer address {
+    font-style: normal;
+}
+
+footer a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+/* Container da busca */
+.busca-container {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+/* Estilo do campo de texto */
+#inputRaca {
+    flex: 1;
+    padding: 12px 20px;
+    border: 2px solid #3498db;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#inputRaca:focus {
+    border-color: #2c3e50;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+}
+
+/* Estilo do botão de limpar */
+#btn-limpar {
+    padding: 10px 20px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#btn-limpar:hover {
+    background-color: #c0392b;
+}
+
+/* Destaque para a linha encontrada (opcional) */
+.linha-destaque {
+    background-color: #fff9c4 !important;
+}
+
+/* 9. RESPONSIVIDADE */
+@media (max-width: 768px) {
+    header h1 { font-size: 2.2rem; }
+    main { padding: 20px; }
+    table { font-size: 0.9rem; }
+}
